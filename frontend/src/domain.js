@@ -1,5 +1,5 @@
-export const categories=['Food','Travel','Shopping','Recharge','Bills','Health','Other'];
-export const colors=['#3b8065','#d69c56','#7686cf','#ad7ba4','#6b9dab','#d17b68','#9a9c91'];
+export const categories=['Food','Travel','Shopping','Recharge','Bills','Health','Tea & Snacks','Fuel','Other'];
+export const colors=['#3b8065','#d69c56','#7686cf','#ad7ba4','#6b9dab','#d17b68','#bea456','#53969a','#9a9c91'];
 export const indiaToday=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 export const money=n=>new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:2}).format(n);
 export const initialEntry=()=>({date:indiaToday(),amount:'',category:'Food',description:'',method:'UPI'});
